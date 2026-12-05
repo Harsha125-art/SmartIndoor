@@ -1,0 +1,4 @@
+method,accuracy (mean),accuracy (std),macro_f1 (mean),macro_f1 (std),building_accuracy (mean),building_accuracy (std)
+"MLP, 3 hidden layers",0.9257,0.0056,0.9092,0.0068,0.9962,0.0012
+"MLP, 4 hidden layers",0.9249,0.0019,0.9078,0.0048,0.9948,0.0027
+"MLP, 5 hidden layers",0.9303,0.0079,0.9131,0.0106,0.9966,0.0004
