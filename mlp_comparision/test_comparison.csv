@@ -1,0 +1,6 @@
+method,accuracy,macro_f1,building_accuracy,correct rows
+SmartIndoor final SVM,0.901,0.8808,0.9928,1001
+1-nearest neighbor (paper),0.9091,0.8937,0.9964,1010
+"MLP, 3 hidden layers (average of 5 seeds)",0.9244,0.9072,0.9964,1027
+"MLP, 4 hidden layers (average of 5 seeds)",0.9289,0.9148,0.9964,1032
+"MLP, 5 hidden layers (average of 5 seeds)",0.9352,0.9203,0.9964,1039

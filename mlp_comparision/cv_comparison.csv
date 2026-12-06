@@ -1,0 +1,8 @@
+,macro_f1,macro_f1,accuracy,accuracy,building_accuracy,building_accuracy
+,mean,std,mean,std,mean,std
+method,,,,,,
+SmartIndoor final SVM,0.839,0.091,0.86,0.075,0.989,0.007
+1-nearest neighbor (paper),0.845,0.08,0.847,0.069,0.98,0.026
+"MLP, 3 hidden layers",0.861,0.082,0.891,0.068,0.994,0.006
+"MLP, 4 hidden layers",0.865,0.087,0.888,0.071,0.992,0.009
+"MLP, 5 hidden layers",0.867,0.092,0.889,0.082,0.992,0.01
